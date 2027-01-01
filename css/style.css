@@ -3366,3 +3366,13 @@ a.proof-label-link{text-decoration:none;cursor:pointer;display:block}
 .about-mission p{margin:10px 0 0;font-size:1.05rem;font-weight:500;line-height:1.8;letter-spacing:0;color:var(--ink)}
 .about-sub{margin:0 0 10px;padding-top:20px;border-top:1px solid #dccfb6;font-size:1.3rem;font-weight:900;line-height:1.5;letter-spacing:.03em}
 .about-top{row-gap:20px}
+
+/* 03 料金：番号を札の横へ移し、見出し・説明文・カードの左端をそろえる（2026-12-17） */
+.px .px-head{grid-template-columns:auto 1fr;grid-template-areas:"no chip" "title title" "lead lead";align-items:center;align-content:start;gap:8px 12px;margin:0 0 18px}
+.px-lead{grid-area:lead}
+.px-lead p{margin:0}
+.px-lead .nb{display:inline-block}
+.px-lead-t{font-size:1.1rem;font-weight:900;line-height:1.55;color:var(--ink)}
+.px-lead-t em{font-style:normal;color:var(--green)}
+.px-lead .px-lead-d{margin-top:4px;font-size:.88rem;line-height:1.7;color:var(--sub)}
+@media (max-width:960px){.px-lead-t{font-size:1.2rem}.px-lead .px-lead-d{font-size:.92rem}}
