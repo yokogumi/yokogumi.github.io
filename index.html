@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ヨコグミ｜飲食店のインスタ運用・HP制作｜石川の飲食店のInstagram、撮影から投稿まで</title>
-<meta name="description" content="忙しくて投稿できないInstagramを、代行します。石川・金沢の飲食店へ、お店に伺って撮影し、投稿まで担当します。初期費用は2026年12月末まで無料、3か月から始められる月額プランです。ホームページ制作も承ります。45分の無料相談から。">
+<meta name="description" content="忙しくて投稿できないInstagramを、代行します。石川・金沢の飲食店へ、お店に伺って撮影し、投稿まで担当します。初期費用は2027年5月末まで無料、3か月から始められる月額プランです。ホームページ制作も承ります。45分の無料相談から。">
 <link rel="canonical" href="https://yokogumi.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ヨコグミ｜飲食店のインスタ運用・HP制作">
@@ -18,8 +18,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="css/style.css?v=20261216A">
+<link rel="stylesheet" href="css/style.css?v=20261217A">
 <script src="js/config.js"></script>
+<style>
+#menu .ml{display:block;padding:0}
+#menu .ml details{border:0}
+#menu .ml summary{display:flex;justify-content:space-between;gap:0 16px;min-height:0;padding:9px 0;font-size:inherit;font-weight:400;line-height:1.6}
+#menu .ml summary::before{content:none}
+#menu .ml .ml-n::after{content:"＋";margin-left:8px;font-weight:900;color:var(--green)}
+#menu .ml details[open] .ml-n::after{content:"－"}
+#menu .ml p{margin:0;padding:2px 0 14px;font-size:.88rem;line-height:1.8;color:var(--sub)}
+#menu .pl-menu .nb{display:inline-block}
+#menu .pl-one-ok{margin-left:14px;padding:0 10px;border:1px solid var(--green);border-radius:999px;font-size:.78rem;font-weight:700;line-height:1.7;color:var(--green)}
+@media (max-width:760px){#menu .pl-menu .pl-one-ok{display:block;width:fit-content;margin:4px 0 6px}}
+#menu .ml small{display:block;font-size:.8rem}
+@media (max-width:760px){#menu .ml summary{flex-direction:column}}
+</style>
+<style>
+#why .why-m h2{line-height:1.2;letter-spacing:-.005em;font-size:clamp(1.8rem,4.4vw,3rem)}
+#why .why-m h2 .nb{display:block;white-space:nowrap}
+#why .why-m h2 em{display:block;font-size:min(1.9em,8.2vw);line-height:1.2;margin-top:4px}
+#why .why-m p{margin-top:20px;font-weight:400}
+@media (max-width:760px){#why .why-m h2{font-size:1.5rem}#why .why-m h2 em{font-size:min(2.25rem,9.6vw)}}
+#why .why-dots{display:none}
+@media (min-width:961px){#why .why-m{position:relative}#why .why-dots{display:block;position:absolute;right:0;bottom:-4px;width:min(308px,calc(26vw - 40px));height:auto;pointer-events:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
@@ -107,18 +130,23 @@
           <p class="px-no">01</p>
           <h3>インスタ運用代行</h3>
           <p class="px-chip">毎月のプラン</p>
+          <div class="px-lead">
+            <p class="px-lead-t"><span class="nb">毎月、アルバイト約3日分の費用で、</span><span class="nb"><em>プロがインスタを担当。</em></span></p>
+            <p class="px-lead-d"><span class="nb">デザイン実績20年の元弁当屋が、</span><span class="nb">企画から投稿まで。</span></p>
+          </div>
         </header>
         <div class="px-cards px-cards-2">
           <article class="pc-card">
             <h4>投稿おまかせプラン</h4>
             <p class="pc-price"><b>3<i>万円</i></b><span>／月<small>（税別）</small></span></p>
             <ul class="pc-list">
+              <li class="on"><span class="ic" aria-hidden="true"></span>月4回の投稿</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>企画・文章・編集・投稿</li>
               <li class="off"><span class="ic" aria-hidden="true"></span>プロフィールの改善</li>
               <li class="off"><span class="ic" aria-hidden="true"></span>お店に伺って撮影</li>
               <li class="off"><span class="ic" aria-hidden="true"></span>ストーリーズの投稿</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>月1回の相談</li>
-              <li class="on"><span class="ic" aria-hidden="true"></span>月次レポート（1枚）</li>
+              <li class="on"><span class="ic" aria-hidden="true"></span>月次レポート（結果と改善点）</li>
             </ul>
             <a class="pc-btn js-form" href="#contact" data-service="インスタ運用代行（投稿おまかせプラン）">無料で相談する</a>
           </article>
@@ -127,20 +155,21 @@
             <h4>全部おまかせプラン</h4>
             <p class="pc-price"><b>5<i>万円</i></b><span>／月<small>（税別）</small></span></p>
             <ul class="pc-list">
+              <li class="on"><span class="ic" aria-hidden="true"></span>月4回の投稿</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>企画・文章・編集・投稿</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>プロフィールの改善</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>お店に伺って撮影（3か月に1回）</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>ストーリーズの投稿（月4本まで）</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>月1回の相談</li>
-              <li class="on"><span class="ic" aria-hidden="true"></span>月次レポート（1枚）</li>
+              <li class="on"><span class="ic" aria-hidden="true"></span>月次レポート（結果と改善点）</li>
             </ul>
             <a class="pc-btn pc-btn-hi js-form" href="#contact" data-service="インスタ運用代行（全部おまかせプラン）">無料で相談する</a>
           </article>
         </div>
-        <p class="px-fee"><em class="px-camp">キャンペーン中</em>初期費用　<s>15,000円</s>　<b>0円</b><span class="px-tax">（税別）</span><span>※2026年12月31日まで</span></p>
+        <p class="px-fee"><em class="px-camp">キャンペーン中</em>初期費用　<s>15,000円</s>　<b>0円</b><span class="px-tax">（税別）</span><span>※2027年5月31日まで</span></p>
         <details class="px-more"><summary>プランの詳細・条件</summary><ul class="px-terms">
-          <li><b>投稿数</b>月4本（フィード3＋リール1、編集込み）。追加は4本3万円、リールのみの追加は1本1万円〜です</li>
-          <li><b>月次レポート</b>毎月、フォロワー数・リーチ・プロフィールアクセスなどを1枚にまとめて、お渡しします</li>
+          <li><b>投稿数</b>月4回（写真3・リール1が目安、編集込み）。追加は4本3万円、リールのみの追加は1本1万円〜です</li>
+          <li><b>月次レポート</b>毎月、フォロワー数・リーチなどの結果と、次の月の改善点を1枚にまとめて、お渡しします</li>
           <li><b>素材の利用</b>撮影した写真・動画は、HPや食べログにも自由に使えます</li>
           <li><b>プロフィールの改善</b>全部おまかせプランは、紹介文・アイコン・ハイライト・予約へのリンク・固定投稿を、最初に1回整えます（ロゴの新規制作は含みません）。その後の気になる点は、月1回の相談でお伝えします</li>
           <li><b>撮影</b>全部おまかせプランは、初回を契約から1か月以内に行い、以降は3か月に1回。1回あたり約2時間（石川県内）です。追加の撮影は、別オプションです（要相談）</li>
@@ -155,6 +184,10 @@
           <p class="px-no">02</p>
           <h3>ホームページ制作</h3>
           <p class="px-chip">単発</p>
+          <div class="px-lead">
+            <p class="px-lead-t"><span class="nb">閉店後に作るより、</span><span class="nb"><em>話して任せる。</em></span></p>
+            <p class="px-lead-d"><span class="nb">お店の話を伺って、</span><span class="nb">文章からお作りします。</span></p>
+          </div>
         </header>
         <div class="px-cards px-cards-1">
           <article class="pc-card">
@@ -163,7 +196,9 @@
             <ul class="pc-list">
               <li class="on"><span class="ic" aria-hidden="true"></span>スマホ対応</li>
               <li class="on"><span class="ic" aria-hidden="true"></span>Googleマップを掲載</li>
-              <li class="on"><span class="ic" aria-hidden="true"></span>企画・文章作成・編集</li>
+              <li class="on"><span class="ic" aria-hidden="true"></span>企画・構成</li>
+              <li class="on"><span class="ic" aria-hidden="true"></span>文章作成</li>
+              <li class="on"><span class="ic" aria-hidden="true"></span>デザイン</li>
             </ul>
             <a class="pc-btn js-form" href="#contact" data-service="ホームページ制作">無料で相談する</a>
           </article>
@@ -182,15 +217,16 @@
       <ul class="pl-menu">
         <li><span>出張撮影</span><b>10,000円〜</b></li>
         <li><span>ショート動画制作（Instagramリール・TikTok対応）</span><b>10,000円〜</b></li>
-        <li><span>LINE公式構築</span><b>50,000円</b></li>
-        <li><span>Googleビジネスプロフィール（開設と登録）</span><b>20,000円</b></li>
+        <li class="ml"><details>
+          <summary><span class="ml-n">LINE公式構築（すぐ使える状態でお渡し）</span><b>50,000円</b></summary>
+          <p><span class="nb">開設サポート／</span><span class="nb">プロフィール／</span><span class="nb">あいさつ文／</span><span class="nb">メニュー画面1枚／</span><span class="nb">自動応答／</span><span class="nb">QRコード／</span><span class="nb">使い方の説明（30分）</span><small><span class="nb">※配信・クーポン・</span><span class="nb">毎月の運用は含みません</span></small></p>
+        </details></li>
+        <li class="ml"><details>
+          <summary><span class="ml-n">Googleビジネスプロフィール（開設と登録）</span><b>20,000円</b></summary>
+          <p><span class="nb">開設／</span><span class="nb">カテゴリ／</span><span class="nb">営業時間／</span><span class="nb">紹介文／</span><span class="nb">写真10点／</span><span class="nb">お知らせの投稿1本</span><small><span class="nb">※オーナー確認は、</span><span class="nb">お店の方と一緒に行います。</span><span class="nb">毎月の運用は含みません</span></small></p>
+        </details></li>
         <li><span>印刷物・デザイン（チラシ30,000円〜・名刺15,000円〜・ロゴ20,000円〜）</span><b>要見積もり</b></li>
-        <li><span>事業計画書・融資書類の整理（整理まで）</span><b>30,000円</b></li>
-        <li><span>レジ・決済システム導入支援</span><b>20,000円〜</b></li>
-        <li><span>オープン直前の集中サポート（1日8時間・対面）</span><b>50,000円</b></li>
-        <li><span>実務相談（1時間）</span><b>10,000円〜</b></li>
-        <li><span>AIレッスン（3か月・全6回）</span><b>36,000円</b></li>
-        <li><span>アプリ・ツール開発（お店専用に作成）</span><b>要見積もり</b></li>
+        <li><span>開業支援各種<br><span style="font-size:.88rem;color:var(--sub)"><span class="nb">事業計画書・融資書類の整理／</span><span class="nb">レジ・決済システムの導入／</span><span class="nb">オープン直前のサポート</span><span class="nb pl-one-ok">1つだけでもOK</span></span></span><b>要見積もり</b></li>
       </ul>
       <p class="pl-tax">価格は税別</p>
     </details>
@@ -200,7 +236,11 @@
 <section class="sec" id="why">
   <div class="wrap">
     <p class="sec-label"><span>04</span> WHY YOKOGUMI</p>
-    <h2 class="why-h"><span class="ln">経営したから、<em>忙しさ</em>も<br class="sp-br"><em>集客の苦労</em>も分かる。</span><span class="ln">運用したから、<em>反応の取れる</em><br class="sp-br"><em>見せ方</em>を知っている。</span><span class="ln ln-end"><b class="dakara">だから、</b>お店の<em>魅力</em>が<br class="sp-br">伝わる投稿をつくれます。</span></h2>
+    <div class="about-mission why-m">
+      <svg class="why-dots" viewBox="0 -4 308 268" aria-hidden="true" focusable="false"><clipPath id="why-c3434"><circle cx="34" cy="34" r="27"/></clipPath><circle cx="34" cy="34" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c3434)" fill="#FBF3E7"><circle cx="34" cy="29.68" r="9.180000000000001"/><ellipse cx="34" cy="59.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c11224"><circle cx="112" cy="24" r="27"/></clipPath><circle cx="112" cy="24" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c11224)" fill="#FBF3E7"><circle cx="112" cy="19.68" r="9.180000000000001"/><ellipse cx="112" cy="49.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c19024"><circle cx="190" cy="24" r="27"/></clipPath><circle cx="190" cy="24" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c19024)" fill="#FBF3E7"><circle cx="190" cy="19.68" r="9.180000000000001"/><ellipse cx="190" cy="49.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c27038"><circle cx="270" cy="38" r="27"/></clipPath><circle cx="270" cy="38" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c27038)" fill="#FBF3E7"><circle cx="270" cy="33.68" r="9.180000000000001"/><ellipse cx="270" cy="63.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c28126"><circle cx="28" cy="126" r="27"/></clipPath><circle cx="28" cy="126" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c28126)" fill="#FBF3E7"><circle cx="28" cy="121.68" r="9.180000000000001"/><ellipse cx="28" cy="151.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c280128"><circle cx="280" cy="128" r="27"/></clipPath><circle cx="280" cy="128" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c280128)" fill="#FBF3E7"><circle cx="280" cy="123.68" r="9.180000000000001"/><ellipse cx="280" cy="153.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c40216"><circle cx="40" cy="216" r="27"/></clipPath><circle cx="40" cy="216" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c40216)" fill="#FBF3E7"><circle cx="40" cy="211.68" r="9.180000000000001"/><ellipse cx="40" cy="241.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c118236"><circle cx="118" cy="236" r="27"/></clipPath><circle cx="118" cy="236" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c118236)" fill="#FBF3E7"><circle cx="118" cy="231.68" r="9.180000000000001"/><ellipse cx="118" cy="261.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c198236"><circle cx="198" cy="236" r="27"/></clipPath><circle cx="198" cy="236" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c198236)" fill="#FBF3E7"><circle cx="198" cy="231.68" r="9.180000000000001"/><ellipse cx="198" cy="261.65" rx="18.360000000000003" ry="17.82"/></g><clipPath id="why-c272216"><circle cx="272" cy="216" r="27"/></clipPath><circle cx="272" cy="216" r="27" fill="#E4D8C3"/><g clip-path="url(#why-c272216)" fill="#FBF3E7"><circle cx="272" cy="211.68" r="9.180000000000001"/><ellipse cx="272" cy="241.65" rx="18.360000000000003" ry="17.82"/></g><circle cx="154" cy="130" r="68" fill="#FBF3E7"/><circle cx="154" cy="130" r="64" fill="none" stroke="#FF3040" stroke-width="5"/><circle cx="154" cy="130" r="55" fill="#0F6F62"/><clipPath id="why-big"><circle cx="154" cy="130" r="55"/></clipPath><g clip-path="url(#why-big)"><path d="M96 196c0-34 26-46 58-46s58 12 58 46z" fill="#fff"/><circle cx="154" cy="120" r="29" fill="#F6D9BD"/><path d="M124 120c-4-26 12-38 30-38s34 12 30 38c-6-14-14-20-30-20s-24 6-30 20z" fill="#2A2118"/></g><path d="M141 119q4-5 8 0M159 119q4-5 8 0M145 130q9 9 18 0" fill="none" stroke="#2A2118" stroke-width="3" stroke-linecap="round"/><circle cx="204" cy="178" r="23" fill="#FF3040" stroke="#FBF3E7" stroke-width="5"/><path fill="#fff" transform="translate(204 178.5) scale(1.15) translate(-12 -12.2)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54z"/></svg>
+      <h2><span class="nb">フォロワーの数より、</span><span class="nb"><em>ひとりのファンを。</em></span></h2>
+      <p><span class="nb">元弁当屋だから、</span><span class="nb">忙しさも集客の苦労も分かります。</span></p>
+    </div>
     <h3 class="cmp-title"><span class="cmp-title-en mono">DIFFERENCE</span>ほかの業者との違い</h3>
     <div class="cmp">
       <div class="cmp-head" aria-hidden="true"><span class="cmp-h-key"></span><span class="cmp-h-other">ほかの業者</span><span class="cmp-h-me">ヨコグミ</span></div>
@@ -223,39 +263,6 @@
         <p class="cmp-me"><span class="cmp-lbl">ヨコグミ</span><b><span class="cl">自分のお店で、</span><span class="cl"><span class="mk">0から4,000人</span>まで運用。</span></b><span class="cl">運用の途中で見てきた反応と、</span><span class="cl">現場の実態をデータで照らし合わせ、</span><span class="cl">戦略を立てられます</span></p>
       </div>
     </div>
-    <div class="brg">
-      <p class="brg-line"><span class="brg-t"><span class="nb">この違いは、</span><span class="nb">インスタの投稿にそのまま出ます。</span></span></p>
-      <span class="brg-ar" aria-hidden="true"></span>
-    </div>
-    <div class="why-vs">
-     <div class="vs-head">
-      <p class="vs-head-lead"><span class="lead-t"><span class="nb">ご自身が普段インスタを見るときのことを、</span><span class="nb">思い出してみてください。</span></span></p>
-      <p class="vs-head-q"><span class="nb">どこかで見たような</span><br class="mbr"><span class="nb">テンプレ動画や広告感の強い投稿は、</span><br><em class="nb">スワイプして飛ばしていませんか？</em></p>
-      <p class="vs-head-sub"><span class="nb">魅力のあるお店でも、</span><span class="nb">想いのない投稿は、かえって逆効果です。</span></p>
-     </div>
-     <div class="vs-allbox">
-     <p class="vs-cap vs-cap-all"><span class="cap-line cap-l" aria-hidden="true"></span><span class="cap-text">見てもらえる投稿</span><span class="cap-line cap-r" aria-hidden="true"></span></p>
-     <div class="vs-two vs-plusrow">
-      <div class="vs-theory">
-        <p class="vs-lab">運用で知っている</p>
-        <ol class="vs-theory-list">
-          <li><span>01</span>絵の見せ方</li>
-          <li><span>02</span>投稿の順番</li>
-          <li><span>03</span>投稿のタイミング<small>など</small></li>
-        </ol>
-      </div>
-      <span class="vs-plus" aria-hidden="true"><svg viewBox="0 0 48 48" width="56" height="56" fill="none" stroke="#0f6f62" stroke-width="6" stroke-linecap="round"><path d="M6 24h36"/><path d="M24 6v36"/></svg></span>
-      <div class="vs-top">
-        <div class="vs-yes">
-          <p class="vs-lab">経営と直接担当だから出せる</p>
-          <p class="vs-txt"><span class="vs-causes"><span><b>店主の想いが見える</b></span><span><b>お店のぬくもりが見える</b></span></span><span class="vs-then" aria-hidden="true"></span><span class="vs-result"><b>毎回投稿を<em>チェック</em>したくなる</b></span></p>
-        </div>
-      </div>
-     </div>
-     </div>
-      <p class="vs-sub">まずは、店主の想いや店舗の場所、特徴、客層など、実際に見て、聞いて、</p>
-      <p class="vs-end"><span class="nb">あなたのお店の魅力を</span><span class="nb">想いごと届けます。</span></p>
-    </div>
   </div>
 </section>
 
@@ -266,12 +273,10 @@
 
     <div class="about-top">
       <div class="about-title about-mission">
-        <h2><span class="nb">フォロワーの数より、</span><span class="nb"><em>ひとりのファン</em>を。</span></h2>
-        <p><span class="nb">お店の良さをきちんと伝えて、</span><span class="nb">また来たくなる関係をつくります。</span></p>
+        <h2><span class="nb">横に並んで、</span><span class="nb"><em>一緒に考えます。</em></span></h2>
       </div>
       <figure class="portrait"><img src="assets/img/profile.jpg" alt="弁当店「べんとも」のキャップとデニムのエプロン姿の村田" width="640" height="800" loading="lazy"><figcaption class="portrait-cap"><span>代表</span>村田 一訓</figcaption></figure>
       <div class="about-body">
-        <h3 class="about-sub">横に並んで、一緒に考えます。</h3>
         <p class="lead"><span class="nb">印刷業界で約20年勤めたのち、</span><span class="nb">コロナ禍をきっかけに、</span><span class="nb">妻と温めていた夢に踏み出しました。</span><br><span class="nb">飲食未経験のまま、</span><span class="nb"><b class="lead-em">弁当店「べんとも」</b>を開業しました。</span></p>
         <p class="own-words"><span class="nb">実際に自分で店をやって、</span><span class="nb">集客も数字も、ちゃんと見てきました。</span><br>
         <span class="nb">損益分岐点も原価率も、</span><span class="nb">感覚ではなく数字で判断してきました。</span><br>
@@ -293,7 +298,7 @@
       <div class="stat"><p class="stat-num mono">約<span data-count="3">3</span><em>か月</em></p><p>開業から単月黒字化</p></div>
       <div class="stat"><p class="stat-num mono"><span data-count="3">3</span><em>年</em><span data-count="8">8</span><em>か月</em></p><p>弁当屋を経営</p></div>
       <div class="stat"><p class="stat-num mono">約<span data-count="1.5" data-dec="1">1.5</span><em>倍</em></p><p>年間売上の伸び<br><small>2023年度 → 2025年度</small></p></div>
-      <div class="stat"><p class="stat-num mono">約<span data-count="4000">4,000</span><em>人</em></p><p>Instagramを運用<br><small>フォロワー数</small></p></div>
+      <div class="stat"><p class="stat-num mono"><span data-count="4000">4,000</span><em>人</em></p><p>Instagramを運用<br><small>フォロワー数</small></p></div>
     </div>
     </div>
     </div>
@@ -307,7 +312,7 @@
   <div class="wrap">
     <p class="sec-label"><span>06</span> WORKS</p>
     <h2>制作実績</h2>
-    <p class="lead"><span class="nb">ヨコグミ名義の制作実績は、</span><span class="nb">まだ多くありません。</span><span class="nb">実際に制作したものと、</span><span class="nb">実在しない店を題材にした</span><span class="nb">自主制作のサンプルを載せています。</span></p>
+    <p class="lead"><span class="nb">実際のお客様の制作実績と、</span><span class="nb">架空のお店を想定した</span><span class="nb">自主制作のサンプルを</span><span class="nb">ご紹介します。</span></p>
     <ul class="works reveal">
       <li class="work work-video">
         <div class="work-link">
@@ -393,9 +398,9 @@
     <p class="lead">契約ありきではありません。相談だけでもかまいません。お気軽にご相談ください。</p>
     <ol class="flow reveal">
       <li class="fs fs1"><span class="flow-tag"><small>STEP</small>01</span><div class="flow-card"><span class="flow-chip">無料</span><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11h22a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H19l-7 6v-6H8a3 3 0 0 1-3-3V14a3 3 0 0 1 3-3z"/><path d="M37 19h2a4 4 0 0 1 4 4v9a3 3 0 0 1-3 3h-2v5l-6-5h-8"/></svg></span><h3>無料相談</h3><p>1回45分。<span class="nb">オンラインまたは対面</span><span class="nb">（石川・金沢を中心に）。</span><span class="nb">気になっていることを、</span><span class="nb">そのままお話しください。</span></p></div></li>
-      <li class="fs fs2"><span class="flow-tag"><small>STEP</small>02</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="9" width="28" height="33" rx="3"/><path d="M18 9V6h12v3M17 20h14M17 27h14M17 34h8"/></svg></span><h3>プランを選ぶ</h3><p><span class="nb">投稿おまかせ・全部おまかせ・</span><span class="nb">1ページ制作の中から、</span><span class="nb">お店に合うものを選びます。</span><span class="nb">無理にすすめることは</span><span class="nb">ありません。</span></p></div></li>
-      <li class="fs fs3"><span class="flow-tag"><small>STEP</small>03</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l4 4 7-8M8 31l4 4 7-8M26 15h14M26 32h14"/></svg></span><h3>初期設計・撮影</h3><p><span class="nb">お店のこだわりや雰囲気を伺い、</span><span class="nb">方向性を決めます。</span><span class="nb">全部おまかせプランは、</span><span class="nb">お店に伺って撮影します。</span></p></div></li>
-      <li class="fs fs4"><span class="flow-tag"><small>STEP</small>04</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 28l5 5 9-11"/></svg></span><h3>運用開始</h3><p><span class="nb">毎月の投稿と、</span><span class="nb">月1回の相談がはじまります。</span><span class="nb">1ページ制作は、</span><span class="nb">内容をご相談のうえ制作します。</span></p></div></li>
+      <li class="fs fs2"><span class="flow-tag"><small>STEP</small>02</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="9" width="28" height="33" rx="3"/><path d="M18 9V6h12v3M17 20h14M17 27h14M17 34h8"/></svg></span><h3>内容を決める</h3><p><span class="nb">インスタ運用、</span><span class="nb">ホームページ制作などから、</span><span class="nb">お店に合うものを選びます。</span><span class="nb">無理にすすめることは</span><span class="nb">ありません。</span></p></div></li>
+      <li class="fs fs3"><span class="flow-tag"><small>STEP</small>03</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14l4 4 7-8M8 31l4 4 7-8M26 15h14M26 32h14"/></svg></span><h3>打ち合わせ</h3><p><span class="nb">お店のこだわりや雰囲気を伺い、</span><span class="nb">方向性を決めます。</span><span class="nb">撮影を含むプランは、</span><span class="nb">お店に伺って撮影します。</span></p></div></li>
+      <li class="fs fs4"><span class="flow-tag"><small>STEP</small>04</span><div class="flow-card"><span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6h18l8 8v28H12z"/><path d="M30 6v8h8M18 28l5 5 9-11"/></svg></span><h3>制作・運用スタート</h3><p><b>インスタ運用</b><br><span class="nb">毎月の投稿と、</span><span class="nb">月1回の相談</span><br><b>HP制作</b><br><span class="nb">内容を確認いただきながら</span><span class="nb">制作</span></p></div></li>
     </ol>
   </div>
 </section>
